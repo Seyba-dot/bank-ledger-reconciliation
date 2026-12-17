@@ -1,0 +1,25 @@
+date,reference,description,amount
+2026-11-02,INV1040,Receipt City Florists,240.00
+2026-11-03,PO301,Payment Northern Energy,-560.00
+2026-11-04,INV1042,Receipt Harbour Gym,180.00
+2026-11-05,PO303,Payment Packright Ltd,-96.40
+2026-11-06,INV1044,Receipt City Florists,512.75
+2026-11-09,PO307,Payment Fresh Produce Co,-402.90
+2026-11-10,INV1048,Receipt Oak Dental,180.00
+2026-11-11,PO309,Payment Fresh Produce Co,-318.00
+2026-11-12,INV1050,Receipt Marlow Lettings,180.00
+2026-11-12,INV1100,Receipt Oak Dental,725.00
+2026-11-12,INV1102,Receipt Kestrel Studios,1245.00
+2026-11-13,PO311,Payment Mersey Dairy,-96.40
+2026-11-16,DD552,Northern Energy,-275.00
+2026-11-16,INV1054,Receipt Brook Vets,420.00
+2026-11-17,PO315,Payment Fresh Produce Co,-402.90
+2026-11-18,INV1056,Receipt Harbour Gym,240.00
+2026-11-19,PO317,Payment Packright Ltd,-96.40
+2026-11-19,PO351,Payment Cleanline Supplies,-318.00
+2026-11-20,DD,Direct credit City Florists,300.00
+2026-11-20,INV1058,Receipt Brook Vets,512.75
+2026-11-20,PO350,Payment Mersey Dairy,-233.60
+2026-11-23,PO321,Payment Northern Energy,-96.40
+2026-11-25,INV1101,Receipt Brook Vets,410.00
+2026-11-30,CHG,Bank charges November,-12.50
